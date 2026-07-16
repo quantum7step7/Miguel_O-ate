@@ -1,0 +1,160 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ejemplo final de una mini pagina HTML usando Bootstrap.">
+    <title>Pagina 5 - Mini pagina HTML</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+  </head>
+  <body>
+    <header>
+      <!-- COMPONENTE Bootstrap: barra de navegacion responsive. -->
+      <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Navegacion principal">
+        <section class="container">
+          <a class="navbar-brand marca-sitio" href="index.html">Funcionamiento de la Web</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">URL</a></li>
+              <li class="nav-item"><a class="nav-link" href="pagina_2_solicitud_http.html">HTTP</a></li>
+              <li class="nav-item"><a class="nav-link" href="pagina_3_servidor.html">Servidor</a></li>
+              <li class="nav-item"><a class="nav-link" href="pagina_4_renderizado.html">Renderizado</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="pagina_5_mini_pagina.html">Mini pagina</a></li>
+            </ul>
+          </div>
+        </section>
+      </nav>
+
+      <section class="hero">
+        <div class="container">
+          <!-- COMPONENTE Bootstrap: badge para identificar la etapa. -->
+          <span class="badge etiqueta-etapa mb-3">Etapa 5</span>
+          <h1 class="display-5 fw-bold">Ejemplo practico de una mini pagina HTML</h1>
+          <p class="lead col-lg-8">El recorrido termina cuando el usuario ve una pagina organizada, navegable y facil de leer.</p>
+          <!-- COMPONENTE Bootstrap: botones de navegacion. -->
+          <a class="btn btn-light btn-lg me-2" href="pagina_4_renderizado.html">Anterior</a>
+          <a class="btn btn-outline-light btn-lg" href="index.html">Volver al inicio</a>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="container py-5">
+        <!-- COMPONENTE Bootstrap: grid responsive con columnas. -->
+        <section class="row g-4 align-items-center">
+          <article class="col-lg-6">
+            <!-- COMPONENTE Bootstrap: card con imagen y texto. -->
+            <div class="card tarjeta-etapa shadow-sm">
+              <img src="imagenes/mini_pagina.jpg" class="card-img-top" alt="Ejemplo visual de una mini pagina HTML">
+              <div class="card-body">
+                <h2 class="h4 card-title">Estructura basica</h2>
+                <p class="card-text">Una pagina sencilla suele tener encabezado, navegacion, contenido principal y pie de pagina.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="col-lg-6">
+            <h2 class="h3">Elementos que no deben faltar</h2>
+            <!-- COMPONENTE Bootstrap: list group para organizar elementos. -->
+            <ul class="list-group mb-4">
+              <li class="list-group-item">Titulo claro dentro del encabezado.</li>
+              <li class="list-group-item">Contenido principal dentro de main.</li>
+              <li class="list-group-item">Etiquetas semanticas para ordenar informacion.</li>
+              <li class="list-group-item">Enlaces y botones para facilitar la navegacion.</li>
+            </ul>
+            <!-- COMPONENTE Bootstrap: boton que abre un modal. -->
+            <button class="btn btn-primary" type="button" data-bs-toggle="modal" data-bs-target="#modalResumen">
+              Ver resumen del sitio
+            </button>
+          </article>
+        </section>
+      </section>
+
+      <section class="seccion-suave py-5">
+        <div class="container">
+          <section class="row g-4">
+            <article class="col-lg-7">
+              <h2 class="h3">Codigo de ejemplo</h2>
+              <pre class="codigo-ejemplo"><code>&lt;header&gt;
+  &lt;h1&gt;Mi pagina&lt;/h1&gt;
+&lt;/header&gt;
+&lt;main&gt;
+  &lt;section&gt;
+    &lt;h2&gt;Bienvenido&lt;/h2&gt;
+    &lt;p&gt;Contenido principal.&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/main&gt;
+&lt;footer&gt;Fin de la pagina&lt;/footer&gt;</code></pre>
+            </article>
+
+            <article class="col-lg-5">
+              <h2 class="h3">Formulario de cierre</h2>
+              <!-- COMPONENTE Bootstrap: formulario con labels y controles visibles. -->
+              <form action="index.html" method="get">
+                <div class="mb-3">
+                  <label class="form-label" for="tema_favorito">Tema favorito</label>
+                  <select class="form-select" id="tema_favorito" name="tema_favorito">
+                    <option value="url">La URL</option>
+                    <option value="solicitud">La solicitud HTTP</option>
+                    <option value="servidor">El servidor</option>
+                    <option value="renderizado">El renderizado HTML</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label" for="mensaje_final">Explica por que te parecio importante</label>
+                  <textarea class="form-control" id="mensaje_final" name="mensaje_final" rows="4" placeholder="Escribe una breve conclusion"></textarea>
+                </div>
+                <div class="form-check mb-3">
+                  <input class="form-check-input" type="checkbox" value="si" id="repasar" name="repasar">
+                  <label class="form-check-label" for="repasar">Deseo volver al inicio para repasar.</label>
+                </div>
+                <button class="btn btn-primary" type="submit">Volver a la pagina 1</button>
+                <button class="btn btn-outline-primary" type="reset">Borrar</button>
+              </form>
+            </article>
+          </section>
+        </div>
+      </section>
+
+      <section class="container py-5">
+        <article class="alert alert-success mb-0" role="alert">
+          El proceso completo empieza con una URL, sigue con una solicitud HTTP, pasa por el servidor y termina con el renderizado.
+        </article>
+      </section>
+
+      <!-- COMPONENTE Bootstrap: modal con aria-labelledby para lectores de pantalla. -->
+      <section class="modal fade" id="modalResumen" tabindex="-1" aria-labelledby="tituloModalResumen" aria-hidden="true">
+        <article class="modal-dialog">
+          <div class="modal-content">
+            <header class="modal-header">
+              <h2 class="modal-title h5" id="tituloModalResumen">Resumen del recorrido</h2>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </header>
+            <section class="modal-body">
+              <p>El sitio explica como una direccion escrita en el navegador se convierte en una pagina visible. Cada pagina representa una etapa del proceso.</p>
+            </section>
+            <footer class="modal-footer">
+              <!-- COMPONENTE Bootstrap: boton para cerrar el modal. -->
+              <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Entendido</button>
+            </footer>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="pie-pagina">
+      <section class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+        <a href="pagina_4_renderizado.html">Anterior: Renderizado</a>
+        <p class="mb-0">Proyecto educativo con Bootstrap y buenas practicas basicas.</p>
+        <a href="index.html">Inicio del sitio</a>
+      </section>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+

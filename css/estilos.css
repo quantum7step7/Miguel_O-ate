@@ -1,0 +1,116 @@
+/* Estilos propios del proyecto. Bootstrap se usa desde CDN y no se modifica. */
+:root {
+  --color-principal: #0f5e6f;
+  --color-principal-oscuro: #12343b;
+  --color-acento: #f4a261;
+  --color-fondo: #f6f8fb;
+  --color-texto: #1f2a32;
+}
+
+body {
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar,
+.pie-pagina {
+  /* Decision de contraste: fondo oscuro para que los enlaces blancos se lean mejor. */
+  background-color: var(--color-principal-oscuro);
+}
+
+.marca-sitio {
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.hero {
+  /* Decision de jerarquia visual: el hero separa la etapa principal del resto del contenido. */
+  background: linear-gradient(135deg, var(--color-principal), #2a9d8f);
+  color: #ffffff;
+  padding: 56px 0;
+}
+
+.etiqueta-etapa {
+  background-color: var(--color-acento);
+  color: #1f2a32;
+}
+
+.tarjeta-etapa {
+  border: 1px solid #d8e1e8;
+  border-radius: 8px;
+  height: 100%;
+}
+
+.tarjeta-etapa img {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.seccion-suave {
+  background-color: #ffffff;
+}
+
+.btn-primary {
+  background-color: var(--color-principal);
+  border-color: var(--color-principal);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--color-principal-oscuro);
+  border-color: var(--color-principal-oscuro);
+}
+
+.btn-outline-primary {
+  color: var(--color-principal);
+  border-color: var(--color-principal);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+  background-color: var(--color-principal);
+  border-color: var(--color-principal);
+}
+
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  /* Decision de accesibilidad: foco visible para navegar con teclado. */
+  outline: 3px solid #ffd166;
+  outline-offset: 2px;
+}
+
+.imagen-contenido {
+  border-radius: 8px;
+  border: 1px solid #d8e1e8;
+}
+
+.codigo-ejemplo {
+  background-color: #12232e;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 16px;
+  overflow-x: auto;
+}
+
+.pie-pagina {
+  color: #ffffff;
+  padding: 24px 0;
+}
+
+.pie-pagina a {
+  color: #ffffff;
+}
+
+@media (max-width: 576px) {
+  .hero {
+    padding: 40px 0;
+  }
+
+  .display-5 {
+    font-size: 2rem;
+  }
+}
